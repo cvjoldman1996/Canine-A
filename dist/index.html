@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>CanisAtlas · Interactive canine anatomy</title>
+<meta name="description" content="Explore the anatomy of the dog with interactive illustrations, detailed comparisons and veterinary study quizzes.">
+<link rel="preload" href="dm.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="engraving.jpg" as="image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="header">
+<button id="brand" aria-label="CanisAtlas home" data-action="home"><img src="mark.svg" alt=""><span>Canis<span>Atlas</span></span></button>
+<nav aria-label="Study tools" id="nav"></nav>
+<div class="end">
+<button id="searchBtn" data-action="search" aria-label="Search anatomy"></button>
+<button class="iconbtn" data-icon="help" aria-label="Atlas guide" title="Atlas guide" data-action="help"></button>
+</div>
+</header>
+<main>
+<aside id="sidebar"></aside>
+<section id="stage" aria-label="Interactive body map">
+<div id="toolbar"></div>
+<div id="map" aria-label="Canine anatomy diagram"></div>
+<div id="controls"></div>
+</section>
+<section id="inspect" aria-label="Structure notes"></section>
+</main>
+<dialog id="modal"></dialog>
+<div id="notice" role="status"></div>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="icons.js"></script>
+<script src="atlas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
